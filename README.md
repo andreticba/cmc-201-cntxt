@@ -1,12 +1,12 @@
-<!-- README.md | Vitalia Kit v0.0.1 | 05-12-2026 20:40(GMT-04:00) -->
-**README.md | Vitalia Kit v0.0.1 | 05-12-2026 20:40(GMT-04:00)**
+<!-- README.md | Vitalia Kit v0.0.1 | 06-12-2026 11:05(GMT-04:00) -->
+**README.md | Vitalia Kit v0.0.1 | 06-12-2026 11:05(GMT-04:00)**
 
 # 🧠 Painel de Contexto — test_concurso
 
-![Status](https://img.shields.io/badge/Status-Inicializado-lightgrey?style=flat-square)
-![Semáforo](https://img.shields.io/badge/Sem%C3%A1foro-Inicializado-lightgrey?style=flat-square)
-![Modo](https://img.shields.io/badge/Modo-local--only-blue?style=flat-square)
-![Sync](https://img.shields.io/badge/Sync-Pendente-informational?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Ativo-green?style=flat-square)
+![Semáforo](https://img.shields.io/badge/Sem%C3%A1foro-Sincronizado-green?style=flat-square)
+![Modo](https://img.shields.io/badge/Modo-dual--repo-blue?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-06--12--2026%2011%3A05%3A16%28GMT--04%3A00%29-informational?style=flat-square)
 ![Grounding](https://img.shields.io/badge/Grounding-OK-green?style=flat-square)
 
 > **Vitalia Kit v0.0.1 — Ledger de Memória Persistente e Orquestração Multi-Máquina.**  
@@ -21,8 +21,8 @@
 ```mermaid
 flowchart TD
     HUB["test_concurso (Session Ledger)"]
-    INIT_NODE["Aguardando primeira sessão registrada"]
-    HUB --> INIT_NODE
+    SHARD_1["servido — Concepcao, especificacao SDD e implementacao compl"]
+    HUB --> SHARD_1
 ```
 
 </div>
@@ -43,7 +43,7 @@ flowchart TD
     </tr>
   </thead>
   <tbody>
-    <tr><td colspan="6" align="center"><em>Nenhuma sessão registrada ainda.</em></td></tr>
+    <tr><td><code>servido</code> (72a556ad)</td><td>Concepcao, especificacao SDD e implementacao completa da feature 001-sprint-cmc201 (Frontend MVP + Skills Vitalia Kit + Pipeline RAG pgvector 768d com Ollama + README)</td><td align="center"><code>session-end</code></td><td align="center">completed</td><td>06-12-2026 11:05:16(GMT-04:00)</td><td>Configurar .env local, baixar embeddinggemma no Ollama, aplicar scripts/init_db.sql no PostgreSQL e ingerir o Lote 1 (Legislacao Municipal de Cuiaba) para iniciar os estudos do Dia 01 em 07/12/2026.</td></tr>
   </tbody>
 </table>
 
@@ -51,7 +51,11 @@ flowchart TD
 
 ## 🎯 Sessão Ativa em Destaque
 
-*Nenhuma sessão ativa registrada. Execute `/vitalia-session-end` ao encerrar a sessão.*
+- **Máquina:** `servido` (`72a556ad`)
+- **Shard ID:** `72a556ad_06122026110516_e56a86`
+- **Tarefa:** Concepcao, especificacao SDD e implementacao completa da feature 001-sprint-cmc201 (Frontend MVP + Skills Vitalia Kit + Pipeline RAG pgvector 768d com Ollama + README)
+- **Status:** `completed` | **Último Sync:** `06-12-2026 11:05:16(GMT-04:00)`
+- **Próximo Passo (P0):** Configurar .env local, baixar embeddinggemma no Ollama, aplicar scripts/init_db.sql no PostgreSQL e ingerir o Lote 1 (Legislacao Municipal de Cuiaba) para iniciar os estudos do Dia 01 em 07/12/2026.
 
 ---
 
@@ -62,7 +66,7 @@ flowchart TD
 
 <br/>
 
-*Histórico de sessões vazio.*
+- **`06-12-2026 11:05:16(GMT-04:00)`** — `servido` (`72a556ad_06122026110516_e56a86`): Concepcao, especificacao SDD e implementacao completa da feature 001-sprint-cmc201 (Frontend MVP + Skills Vitalia Kit + Pipeline RAG pgvector 768d com Ollama + README) *(Próximo: Configurar .env local, baixar embeddinggemma no Ollama, aplicar scripts/init_db.sql no PostgreSQL e ingerir o Lote 1 (Legislacao Municipal de Cuiaba) para iniciar os estudos do Dia 01 em 07/12/2026.)*
 </details>
 
 <details>
@@ -72,7 +76,9 @@ flowchart TD
 
 | Máquina (ID) | Decisão Arquitetural | Impacto / Racional |
 | :--- | :--- | :--- |
-| — | *Nenhuma decisão consolidada.* | — |
+| `72a556ad` | Entrega em 2 trilhas: Frontend React/TS offline-first sobre JSONs para 07/12 + pipeline RAG local PostgreSQL pgvector(768) e Ollama. | Garante inicio dos estudos na segunda-feira 07/12 sem bloquear pela ingestao completa das leis. |
+| `72a556ad` | Tabela conhecimento_cmc201 com busca hibrida RRF (HNSW + TSVECTOR GIN em portugues), content_hash SHA-256 e source_url NOT NULL. | Combina busca semantica e literal (prazos/artigos), impede duplicatas e assegura rastreabilidade. |
+| `72a556ad` | Unificacao das 4 skills do dominio em .agents/skills/ do Vitalia Kit. | Evita conflito com a arvore legada .agent/ e preserva governanca SDD/P03/P05. |
 </details>
 
 <details>
@@ -82,7 +88,9 @@ flowchart TD
 
 | Máquina (ID) | Categoria | Aprendizado | Racional |
 | :--- | :---: | :--- | :--- |
-| — | — | *Nenhum aprendizado consolidado.* | — |
+| `72a556ad` | `PROJETO` | Usar embeddinggemma (768d nativas, 2K tokens) no Ollama atende VECTOR(768) em portugues sem mistura de dimensoes. | Verificacao P03 na biblioteca oficial do Ollama (GROUNDING_AUDIT.md). |
+| `72a556ad` | `PROJETO` | Exigir fontes_originais[] e fonte_url validados em seed_dia_XX.json garante conferencia direta da veracidade juridica na UI. | Requisito FR-010 evita conteudo sem lastro oficial. |
+| `72a556ad` | `KIT` | Verificar paridade byte a byte entre data/seed_dia_01.json e frontend/public/data/seed_dia_01.json no converge evita dessincronizacao. | Detectado e corrigido durante o /vitalia-converge. |
 </details>
 
 <details>
@@ -103,10 +111,10 @@ flowchart TD
 
 | Categoria | Itens Registrados |
 | :--- | :---: |
-| `context` | 1 |
-| `handoffs` | 0 |
-| `diagnostics` | 0 |
-| `research` | 0 |
+| `context` | 15 |
+| `handoffs` | 3 |
+| `diagnostics` | 1 |
+| `research` | 1 |
 | `backups` | 0 |
 | `telemetry` | 0 |
 | `grounding_decisions` | 0 |

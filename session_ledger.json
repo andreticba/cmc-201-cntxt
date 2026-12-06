@@ -1,5 +1,23 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "05-12-2026 20:38(GMT-04:00)",
-  "shards": []
+  "updated_at": "06-12-2026 11:05:16(GMT-04:00)",
+  "shards": [
+    {
+      "shard_id": "72a556ad_06122026110516_e56a86",
+      "machine_name": "servido",
+      "machine_id": "72a556ad",
+      "mode": "session-end",
+      "last_sync": "06-12-2026 11:05:16(GMT-04:00)",
+      "task": "Concepcao, especificacao SDD e implementacao completa da feature 001-sprint-cmc201 (Frontend MVP + Skills Vitalia Kit + Pipeline RAG pgvector 768d com Ollama + README)",
+      "steps": [
+        "Brainstorming, route, architect, spec-specify, clarify (defect_density 0.0), spec-plan e judge (PASS)",
+        "Decomposicao de tasks.md (T001-T010), task-verifier (PASS) e analyze (7/7 PASS)",
+        "Adequacao FR-010 (fontes_originais/fonte_url/source_url NOT NULL) e reinspecao completa",
+        "Implementacao completa (frontend React+TS, seed_dia_01.json, 4 skills, scripts RAG e DDL)",
+        "Converge PASS, README.md completo e configuracao GitHub"
+      ],
+      "next_step": "Configurar .env local, baixar embeddinggemma no Ollama, aplicar scripts/init_db.sql no PostgreSQL e ingerir o Lote 1 (Legislacao Municipal de Cuiaba) para iniciar os estudos do Dia 01 em 07/12/2026.",
+      "status": "completed"
+    }
+  ]
 }
