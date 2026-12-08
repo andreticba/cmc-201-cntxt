@@ -1,5 +1,5 @@
-<!-- README.md | Vitalia Kit v0.0.1 | 08-12-2026 09:36(GMT-04:00) -->
-**README.md | Vitalia Kit v0.0.1 | 08-12-2026 09:36(GMT-04:00)**
+<!-- README.md | Vitalia Kit v0.0.1 | 08-12-2026 09:39(GMT-04:00) -->
+**README.md | Vitalia Kit v0.0.1 | 08-12-2026 09:39(GMT-04:00)**
 
 # 🧠 Painel de Contexto — test_concurso
 
@@ -7,7 +7,7 @@
 ![Semáforo](https://img.shields.io/badge/Sem%C3%A1foro-Sincronizado-green?style=flat-square)
 ![Modo](https://img.shields.io/badge/Modo-dual--repo-blue?style=flat-square)
 ![Sync](https://img.shields.io/badge/Sync-08--12--2026%2009%3A36%3A48%28GMT--04%3A00%29-informational?style=flat-square)
-![Grounding](https://img.shields.io/badge/Grounding-4%20Pendentes-yellow?style=flat-square)
+![Grounding](https://img.shields.io/badge/Grounding-OK-green?style=flat-square)
 
 > **Vitalia Kit v0.0.1 — Ledger de Memória Persistente e Orquestração Multi-Máquina.**  
 > Este repositório armazena o histórico distribuído, decisões arquiteturais, aprendizados consolidados e projeções de grounding das sessões de trabalho do Vitalia Kit.
@@ -109,7 +109,7 @@ flowchart TD
 
 | Projeção | Status | Domínios Projetados | Pendentes de Curadoria HITL |
 | :--- | :---: | :--- | :---: |
-| [GROUNDING_DOMAINS.md](./GROUNDING_DOMAINS.md) | Ativo | `security_practices`, `software_architecture`, `design_patterns`, `general_web`, `clinical_safety`, `regulations_compliance`, `python_packages`, `provedores_de_ia`, `web_frameworks`, `javascript_ecosystem`, `devops_ci`, `cloud_services` (+3) | `4` pendente(s) |
+| [GROUNDING_DOMAINS.md](./GROUNDING_DOMAINS.md) | Ativo | `security_practices`, `software_architecture`, `design_patterns`, `general_web`, `clinical_safety`, `regulations_compliance`, `python_packages`, `provedores_de_ia`, `web_frameworks`, `javascript_ecosystem`, `devops_ci`, `cloud_services` (+5) | `0` pendentes |
 
 </details>
 
@@ -120,13 +120,13 @@ flowchart TD
 
 | Categoria | Itens Registrados |
 | :--- | :---: |
-| `context` | 28 |
+| `context` | 29 |
 | `handoffs` | 7 |
 | `diagnostics` | 1 |
 | `research` | 2 |
 | `backups` | 0 |
 | `telemetry` | 0 |
-| `grounding_decisions` | 0 |
+| `grounding_decisions` | 2 |
 </details>
 
 ---

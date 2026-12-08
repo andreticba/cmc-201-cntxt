@@ -1,9 +1,9 @@
-<!-- GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 06-12-2026 11:29(GMT-04:00) -->
-**GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 06-12-2026 11:29(GMT-04:00)**
+<!-- GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 08-12-2026 09:39(GMT-04:00) -->
+**GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 08-12-2026 09:39(GMT-04:00)**
 
 # 🛡️ Domínios de Grounding (P03)
 
-![Total](https://img.shields.io/badge/Domínios-15-blue?style=flat-square) ![Global](https://img.shields.io/badge/Global-7-green?style=flat-square) ![Overlays](https://img.shields.io/badge/Overlays-8-informational?style=flat-square) ![Local](https://img.shields.io/badge/Local%2FProjeto-0-yellowgreen?style=flat-square) ![Rejeitados](https://img.shields.io/badge/Rejeitados-0-lightgrey?style=flat-square)
+![Total](https://img.shields.io/badge/Domínios-17-blue?style=flat-square) ![Global](https://img.shields.io/badge/Global-8-green?style=flat-square) ![Overlays](https://img.shields.io/badge/Overlays-8-informational?style=flat-square) ![Local](https://img.shields.io/badge/Local%2FProjeto-1-yellowgreen?style=flat-square) ![Rejeitados](https://img.shields.io/badge/Rejeitados-0-lightgrey?style=flat-square)
 
 [Voltar ao Painel da Sessão](./README.md)
 
@@ -18,6 +18,7 @@
 | `arxiv.org` | arXiv Preprints & Technical Papers | `info` | Repositório científico e preprints de engenharia de IA e roteamento semântico. |
 | `www.anthropic.com` | Anthropic Engineering Research | `info` | Publicações técnicas oficiais da Anthropic sobre arquitetura de agentes eficazes. |
 | `shields.io` | Shields.io Badges Docs | `info` | Documentação oficial da sintaxe de badges estáticos e dinâmicos Shields.io. |
+| `python_docs` | Documentacao Oficial Python & Bibliotecas (ReadTheDocs) | `info` | Documentacao oficial PyMuPDF validada via P03 |
 
 ## 🧩 Overlays de Domínio (`domain_overlay`)
 
@@ -31,6 +32,12 @@
 | `javascript_ecosystem` | Ecossistema JavaScript, TypeScript & React | `javascript` | `—` | `blocking` | Documentação oficial React e TypeScript. |
 | `devops_ci` | DevOps, CI/CD & Containers | `devops` | `—` | `blocking` | GitHub Actions e Docker Compose padrões oficiais. |
 | `cloud_services` | Serviços em Nuvem & Infraestrutura | `cloud` | `—` | `blocking` | Google Cloud Platform e provedores cloud documentação oficial. |
+
+## 📁 Domínios Locais (`local`)
+
+| ID | Nome | Trigger | Descrição |
+| :--- | :--- | :---: | :--- |
+| `municipal_legislation` | Legislacao Municipal de Cuiaba (CMC) | `info` | Portal oficial da Camara Municipal de Cuiaba validado via P03 para o concurso CMC Cargo 201 |
 
 <details>
 <summary><strong>🔗 Fontes Autoritativas por Domínio</strong></summary>
@@ -87,7 +94,13 @@
   - https://www.anthropic.com/research/building-effective-agents (official_vendor)
 - **`shields.io`** (global):
   - https://shields.io/badges/static-badge (official_vendor)
+- **`municipal_legislation`** (local):
+  - https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/O11990.html (official_vendor)
+  - https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/R82016.html (official_vendor)
+  - https://legislativo.camaracuiaba.mt.gov.br/Arquivo/Documents/legislacao/html/C932003.html (official_vendor)
+- **`python_docs`** (global):
+  - https://pymupdf.readthedocs.io/en/latest/recipes-text.html (official_vendor)
 
 </details>
 
-*Projeção gerada em 06-12-2026 11:29(GMT-04:00) — Vitalia Kit v0.0.1*
+*Projeção gerada em 08-12-2026 09:39(GMT-04:00) — Vitalia Kit v0.0.1*
