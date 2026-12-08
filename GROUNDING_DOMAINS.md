@@ -1,5 +1,5 @@
-<!-- GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 05-12-2026 20:40(GMT-04:00) -->
-**GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 05-12-2026 20:40(GMT-04:00)**
+<!-- GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 06-12-2026 11:29(GMT-04:00) -->
+**GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 06-12-2026 11:29(GMT-04:00)**
 
 # 🛡️ Domínios de Grounding (P03)
 
@@ -90,4 +90,4 @@
 
 </details>
 
-*Projeção gerada em 05-12-2026 20:40(GMT-04:00) — Vitalia Kit v0.0.1*
+*Projeção gerada em 06-12-2026 11:29(GMT-04:00) — Vitalia Kit v0.0.1*

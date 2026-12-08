@@ -1,7 +1,23 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "06-12-2026 11:05:16(GMT-04:00)",
+  "updated_at": "08-12-2026 09:36:48(GMT-04:00)",
   "shards": [
+    {
+      "shard_id": "72a556ad_08122026093648_28320f",
+      "machine_name": "servido",
+      "machine_id": "72a556ad",
+      "mode": "session-end",
+      "last_sync": "08-12-2026 09:36:48(GMT-04:00)",
+      "task": "Pipeline unificado de coleta P03, extracao HTML/PDF, chunking por artigo, ingestao pgvector(768) do Lote 1, busca RRF (CLI + FastAPI local) e atualizacao do README (002-pipeline-ingestao-lote1)",
+      "steps": [
+        "Brainstorming, route, architect, specify, plan, tasks, judge e task-verifier concluidos com PASS",
+        "Provisionamento de .venv, .env, banco isolado concurso_cmc201 (pagina_inicio/pagina_fim) e embeddinggemma (768d)",
+        "Implementacao de audit_logger.py, extractors.py (HTML/PDF), fetch_legislacao.py, ingest_legislacao.py (--chunk-mode artigo), rag_query_768.py e rag_api.py",
+        "Ingestao real do Lote 1 (788 chunks) com idempotencia comprovada, 28 testes pytest verdes, converge PASS e README.md atualizado"
+      ],
+      "next_step": "Iniciar estudos do Dia 01/02 utilizando o RAG ja populado (rag_query_768.py / FastAPI 127.0.0.1:8000) e preparar o Lote 2 no manifesto unificado.",
+      "status": "completed"
+    },
     {
       "shard_id": "72a556ad_06122026110516_e56a86",
       "machine_name": "servido",
