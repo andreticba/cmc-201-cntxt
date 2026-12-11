@@ -1,5 +1,5 @@
-<!-- README.md | Vitalia Kit v0.0.1 | 11-12-2026 18:26(GMT-04:00) -->
-**README.md | Vitalia Kit v0.0.1 | 11-12-2026 18:26(GMT-04:00)**
+<!-- README.md | Vitalia Kit v0.0.1 | 11-12-2026 18:27(GMT-04:00) -->
+**README.md | Vitalia Kit v0.0.1 | 11-12-2026 18:27(GMT-04:00)**
 
 # 🧠 Painel de Contexto — test_concurso
 
@@ -129,7 +129,7 @@ flowchart TD
 
 | Categoria | Itens Registrados |
 | :--- | :---: |
-| `context` | 16 |
+| `context` | 17 |
 | `handoffs` | 9 |
 | `diagnostics` | 1 |
 | `research` | 2 |
